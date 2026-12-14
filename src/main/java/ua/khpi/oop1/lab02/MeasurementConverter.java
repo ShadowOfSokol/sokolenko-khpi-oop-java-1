@@ -16,7 +16,7 @@ public class MeasurementConverter {
         double typMibExact = typKibExact / 1024.0;
         double typGibExact = typMibExact / 1024.0;
 
-        System.out.println("--- Типовий набір ---");
+        System.out.println("    Типовий набір    ");
         System.out.printf("Байти: %d B%n", typicalBytes);
         System.out.printf("KiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", typKibInt, typKibExact, typKibExact - typKibInt);
         System.out.printf("MiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", typMibInt, typMibExact, typMibExact - typMibInt);
@@ -31,7 +31,7 @@ public class MeasurementConverter {
         double minMibExact = minKibExact / 1024.0;
         double minGibExact = minMibExact / 1024.0;
 
-        System.out.println("--- Мінімальний набір ---");
+        System.out.println("    Мінімальний набір    ");
         System.out.printf("Байти: %d B%n", minBytes);
         System.out.printf("KiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", minKibInt, minKibExact, minKibExact - minKibInt);
         System.out.printf("MiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", minMibInt, minMibExact, minMibExact - minMibInt);
@@ -46,7 +46,7 @@ public class MeasurementConverter {
         double maxMibExact = maxKibExact / 1024.0;
         double maxGibExact = maxMibExact / 1024.0;
 
-        System.out.println("--- Максимальний набір ---");
+        System.out.println("    Максимальний набір    ");
         System.out.printf("Байти: %d B%n", maxBytes);
         System.out.printf("KiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", maxKibInt, maxKibExact, maxKibExact - maxKibInt);
         System.out.printf("MiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", maxMibInt, maxMibExact, maxMibExact - maxMibInt);
@@ -61,14 +61,14 @@ public class MeasurementConverter {
         double riskyMibExact = riskyKibExact / 1024.0;
         double riskyGibExact = riskyMibExact / 1024.0;
 
-        System.out.println("--- Ризиковий набір ---");
+        System.out.println("    Ризиковий набір    ");
         System.out.printf("Байти: %d B%n", riskyBytes);
         System.out.printf("KiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", riskyKibInt, riskyKibExact, riskyKibExact - riskyKibInt);
         System.out.printf("MiB: ціле = %d, точне = %.6f (різниця = %.6f)%n", riskyMibInt, riskyMibExact, riskyMibExact - riskyMibInt);
         System.out.printf("GiB: ціле = %d, точне = %.6f (різниця = %.6f)%n%n", riskyGibInt, riskyGibExact, riskyGibExact - riskyGibInt);
 
         // Поглиблений рівень (завдання A)
-        System.out.println("--- Поглиблений рівень: розкладання часу ---");
+        System.out.println("    Поглиблений рівень: розкладання часу    ");
         decomposeAndVerify(0L);
         decomposeAndVerify(999_999L);
         decomposeAndVerify(60_000_000L);
