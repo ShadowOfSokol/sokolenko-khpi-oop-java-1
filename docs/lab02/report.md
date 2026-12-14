@@ -87,14 +87,15 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A([Початок decomposeAndVerify]) --> B[/Вхід: totalMicros/]
-    B --> C[days = totalMicros / DAY<br/>remAfterDays = totalMicros % DAY]
-    C --> D[hours = remAfterDays / HOUR<br/>remAfterHours = remAfterDays % HOUR]
-    D --> E[minutes = remAfterHours / MINUTE<br/>remAfterMinutes = remAfterHours % MINUTE]
-    E --> F[seconds = remAfterMinutes / SECOND<br/>microseconds = remAfterMinutes % SECOND]
-    F --> G[restoredMicros = зворотна сума компонентів]
-    G --> H[/Вивести компоненти та перевірку збігу/]
-    H --> I([Кінець])
+    A([Початок decomposeAndVerify]) --> B[/Отримати тривалість у мікросекундах/]
+    B --> C[Виділити цілі доби через / та залишок через %]
+    C --> D[Виділити цілі години через / та залишок через %]
+    D --> E[Виділити цілі хвилини через / та залишок через %]
+    E --> F[Виділити секунди та залишок мікросекунд]
+    F --> G[Зібрати всі компоненти назад у мікросекунди]
+    G --> H[Порівняти відновлене значення з початковим]
+    H --> I[/Вивести компоненти часу та результат перевірки/]
+    I --> J([Кінець])
 ```
 
 ## Структура класів
