@@ -149,7 +149,26 @@
     - `currentUser = "Пользователь"`
     - `workingDirectory = "C:\\OOP\\sokolenko-khpi-oop-java-1"`
   - **Покрокове виконання (Step Over):** Виконано два кроки **Step Over (`F10`)** — у консолі послідовно з'явилися два рядки (`Java version: 21.0.12.1` та `Java vendor: Oracle Corporation`), тоді як решта рядків ще не виконана. Після натискання **Continue** програма успішно завершилася з кодом `0`.
-- **Git-докази:** <статус, історія та перевірка ігнорування>
+- **Git-докази:**
+  - **Перевірка ігнорування:**
+    ```text
+    > git check-ignore -v out/ua/khpi/oop1/lab01/HelloJava.class
+    .gitignore:1:out/       out/ua/khpi/oop1/lab01/HelloJava.class
+    ```
+    Це підтверджує, що каталог `out/` та скомпільовані `.class`-файли ігноруються правилами `.gitignore` і не відстежуються системою контролю версій.
+  - **Стан робочого дерева:**
+    ```text
+    > git status
+    On branch lab01
+    nothing to commit, working tree clean
+    ```
+  - **Історія комітів та гілок:**
+    ```text
+    > git log --oneline --decorate --graph --all
+    * 563af73 (HEAD -> lab01) Add HelloJava and EnvironmentReport classes
+    * 1286bb5 Add to lab01 Markdown report and evidence
+    * 888bef2 (origin/main, origin/HEAD, main) Initial commit
+    ```
 
 [Результати тестування HelloJava у PowerShell 1/2](assets/HJ-PS-1.png)
 [Результати тестування HelloJava у PowerShell 2/2](assets/HJ-PS-2.png)
@@ -158,6 +177,7 @@
 [Результати тестування EnvironmentReport у PowerShell](assets/ER-PS.png)
 [Результати тестування EnvironmentReport у VS Code з Breakpoint 1/2](assets/ER-VS-1.png)
 [Результати тестування EnvironmentReport у VS Code з Breakpoint 2/2](assets/ER-VS-2.png)
+
 ## Висновки
 
-<Підсумок отриманого результату.>
+Під час лабораторної роботи було налаштовано середовище на базі JDK 21, Git та VS Code. Перевірено повний цикл виконання Java-програми: вихідний код із ua.khpi.oop1.lab01 за допомогою компілятора javac перетворюється на байткод, який завантажує та виконує віртуальна машина. Досліджено структуру байткоду через javap, відпрацьовано пошук синтаксичних помилок та налагодження з точкою зупину. Зіставлення CLI та IDE показало, що середовище розробки автоматизує компіляцію, налаштування classpath і запуск. Результати зафіксовано в гілці lab01 на GitHub із відкритим Pull Request до main.
