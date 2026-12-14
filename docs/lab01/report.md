@@ -130,17 +130,20 @@
 
 - **Набір даних:** Використано системні ключі властивостей Java SE (`java.version`, `java.vendor`, `os.name`, `user.name`, `user.dir`), які однозначно виводять версію та постачальника JDK, платформу та поточний робочий каталог запуску.
 - **Результати:** 
+
 | Перевірка | Очікуваний результат | Фактичний доказ |
 |---|---|---|
 | `javac -version` | Основна версія 21 | `javac 21.0.12.1` |
-| Ручна компіляція | Два `.class`-файли в `out\ua\khpi\oop1\lab01\` | `HelloJava.class`, `EnvironmentReport.class` | 
+| Ручна компіляція | Два `.class`-файли в `out\ua\khpi\oop1\lab01\` | `HelloJava.class`, `EnvironmentReport.class` |
 | Ручний запуск | Обидва класи виводять очікуваний текст | `Hello, Java!` та 5 рядків звіту про середовище |
-| Помилковий код | Діагностика `javac` із рядком і позицією | `HelloJava.java:4: error: ';' expected` |
+| Помилковий код | Діагностика `javac` із рядком і позицією | `HelloJava.java:5: error: ';' expected` |
 | Запуск в IDE | Семантично той самий результат, що і в CLI | VS Code запускає `EnvironmentReport` з версією `21.0.12.1` |
-| Налагодження (Debug) | Зупинка на breakpoint, перегляд змінних, Step Over | Змінні `javaVersion`, `javaVendor` |
-| Git ignore |  `out/`, `bin/`, `.class`, `.vscode/` не відстежуються | `git check-ignore -v out/ua/khpi/oop1/lab01/HelloJava.class` спрацьовує, `git status` чистий |
-| Історія Git | Окрема гілка `lab01` від `main`, змістовні коміти | `git log --oneline --graph --all` показує власну історію комітів | 
-| GitHub і PR | Гілка `lab01` опублікована, відкрито до `main` | `git push -u origin lab01` виконано, Pull Reques створено |
+| Налагодження (Debug) | Зупинка на breakpoint, перегляд змінних, Step Over | Змінні `javaVersion`, `javaVendor` видимі на панелі Variables |
+| Git ignore | `out/`, `bin/`, `.class`, `.vscode/` не відстежуються | `git check-ignore -v out/ua/khpi/oop1/lab01/HelloJava.class` спрацьовує, `git status` чистий |
+| Історія Git | Окрема гілка `lab01` від `main`, змістовні коміти | `git log --oneline --graph --all` показує власну історію комітів |
+| GitHub і PR | Гілка `lab01` опублікована, відкрито PR до `main` | `git push -u origin lab01` виконано, Pull Request створено |
+| Markdown-звіт | Файл `docs/lab01/report.md` відтворюється на GitHub | Посилання з `README.md`, таблиці, код та зображення коректно відображаються |
+
 - **Налагодження:**
   - **Точка зупину (Breakpoint):** Встановлено `line breakpoint` у файлі `EnvironmentReport.java` на першому рядку виведення (`System.out.println("Java version: " + javaVersion);`).
   - **Значення локальних змінних (панель Variables):** Після зупинки програми в режимі `Debug` зафіксовано значення змінних до їх виведення в консоль:
