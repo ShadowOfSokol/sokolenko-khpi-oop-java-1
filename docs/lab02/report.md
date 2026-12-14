@@ -70,23 +70,31 @@
 - Зворотна перевірка: `restoredMicros = days * 86_400_000_000L + hours * 3_600_000_000L + minutes * 60_000_000L + seconds * 1_000_000L + microseconds`.
 
 ### Блок-схема
-```text
-[Задати вхідні байти (long)]
-             │
-             ▼
-[Порахувати цілі KiB, MiB, GiB через /]
-             │
-             ▼
-[Порахувати точні KiB, MiB, GiB через / 1024.0]
-             │
-             ▼
-[Знайти різницю між дійсним і цілим]
-             │
-             ▼
-[Вивести результати з одиницями]
-             │
-             ▼
-[Викликати decomposeAndVerify(totalMicros) для завдання A]
+**Основний алгоритм (`main`):**
+
+```mermaid
+flowchart TD
+    A([Початок]) --> B[/Задати байти та константи KiB, MiB, GiB/]
+    B --> C[Обчислити цілі KiB, MiB, GiB через /]
+    C --> D[Обчислити дійсні KiB, MiB, GiB через / 1024.0]
+    D --> E[Знайти різницю: дійсне - ціле]
+    E --> F[/Вивести результати з одиницями/]
+    F --> G[[Виклик decomposeAndVerify для завдання A]]
+    G --> H([Кінець])
+```
+
+**Поглиблений рівень (`decomposeAndVerify`):**
+
+```mermaid
+flowchart TD
+    A([Початок decomposeAndVerify]) --> B[/Вхід: totalMicros/]
+    B --> C[days = totalMicros / DAY<br/>remAfterDays = totalMicros % DAY]
+    C --> D[hours = remAfterDays / HOUR<br/>remAfterHours = remAfterDays % HOUR]
+    D --> E[minutes = remAfterHours / MINUTE<br/>remAfterMinutes = remAfterHours % MINUTE]
+    E --> F[seconds = remAfterMinutes / SECOND<br/>microseconds = remAfterMinutes % SECOND]
+    F --> G[restoredMicros = зворотна сума компонентів]
+    G --> H[/Вивести компоненти та перевірку збігу/]
+    H --> I([Кінець])
 ```
 
 ## Структура класів
