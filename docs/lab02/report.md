@@ -70,7 +70,7 @@
 - Зворотна перевірка: `restoredMicros = days * 86_400_000_000L + hours * 3_600_000_000L + minutes * 60_000_000L + seconds * 1_000_000L + microseconds`.
 
 ### Блок-схема
-**Основний алгоритм (`main`):**
+**Основний алгоритм (`MeasurementConverter`):**
 
 ```mermaid
 flowchart TD
