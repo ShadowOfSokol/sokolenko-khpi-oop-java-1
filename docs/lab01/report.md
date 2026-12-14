@@ -174,13 +174,22 @@
     * 888bef2 (origin/main, origin/HEAD, main) Initial commit
     ```
 
-[Результати тестування HelloJava у PowerShell 1/2](assets/HJ-PS-1.png)
-[Результати тестування HelloJava у PowerShell 2/2](assets/HJ-PS-2.png)
-[Навмисна помилка у HelloJava](assets/HJ-PS-ER.png)
-[Результати тестування HelloJava у VS Code](assets/HJ-VS.png)
-[Результати тестування EnvironmentReport у PowerShell](assets/ER-PS.png)
-[Результати тестування EnvironmentReport у VS Code з Breakpoint 1/2](assets/ER-VS-1.png)
-[Результати тестування EnvironmentReport у VS Code з Breakpoint 2/2](assets/ER-VS-2.png)
+- **Скріншоти виконання та налагодження:**
+
+    ![Результати тестування HelloJava у PowerShell 1/2](assets/HJ-PS-1.png)
+
+    ![Результати тестування HelloJava у PowerShell 2/2](assets/HJ-PS-2.png)
+
+    ![Навмисна помилка у HelloJava](assets/HJ-PS-ER.png)
+
+    ![Результати тестування HelloJava у VS Code](assets/HJ-PS.png)
+
+    ![Результати тестування EnvironmentReport у PowerShell](assets/ER-PS.png)
+
+    ![Результати тестування EnvironmentReport у VS Code з Breakpoint 1/2](assets/ER-VS-1.png)
+
+    ![Результати тестування EnvironmentReport у VS Code з Breakpoint 2/2](assets/ER-VS-2.png)
+
 
 ## Висновки
 
