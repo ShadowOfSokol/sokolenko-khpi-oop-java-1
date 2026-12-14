@@ -182,7 +182,7 @@
 
     ![Навмисна помилка у HelloJava](assets/HJ-PS-ER.png)
 
-    ![Результати тестування HelloJava у VS Code](assets/HJ-PS.png)
+    ![Результати тестування HelloJava у VS Code](assets/HJ-VS.png)
 
     ![Результати тестування EnvironmentReport у PowerShell](assets/ER-PS.png)
 
