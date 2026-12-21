@@ -67,7 +67,7 @@ flowchart TD
 
 ## Структура класів
 
-Програма складається з одного публічного класу `Main` у пакеті `ua.khpi.oop1.lab07` ([Main.java](../../src/main/java/ua/khpi/oop1/lab07/Main.java)):
+Програма складається з одного публічного класу `Main` у папці `ua.khpi.oop1.lab07` ([Main.java](../../src/main/java/ua/khpi/oop1/lab07/Main.java)):
 - `main(String[] args)` - координує запуск тестових наборів для обох рівнів.
 - `insertionSortWithShifts(int[] values, boolean printSteps)` - сортує масив методом вставок за зростанням і повертає кількість виконаних зсувів.
 - `runSortTest(String label, int[] input, boolean printSteps)` - перевіряє `input != null`, створює незалежну копію масиву `Arrays.copyOf`, викликає сортування та виводить результат до і після перетворення.
