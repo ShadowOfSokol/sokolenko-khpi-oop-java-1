@@ -116,7 +116,6 @@ flowchart TD
 ### Компіляція і запуск
 
 ```powershell
-chcp 65001
 New-Item -ItemType Directory -Force out | Out-Null
 javac -encoding UTF-8 -d out src\main\java\ua\khpi\oop1\lab04\DecisionController.java
 java -cp out ua.khpi.oop1.lab04.DecisionController
