@@ -59,7 +59,7 @@ public class AppliedCalculator {
         boolean okCw = isValid && (checkFromCw == toPos);
         boolean okCcw = isValid && (checkFromCcw == toPos);
 
-        System.out.printf("Вхід (%4d -> %4d) | Валідність: %-5b | CW: %4d, CCW: %4d | Перевірка: %b%n",
+        System.out.printf("Вхід (%4d -> %4d) | в межах: %-5b | CW: %4d, CCW: %4d | перевірка: %b%n",
                 fromPos, toPos, isValid, cwSteps, ccwSteps, (okCw && okCcw));
     }
 }
