@@ -1,24 +1,13 @@
-# Каталоги ручної та автоматичної компіляції Java
 out/
 bin/
-target/
-build/
 
-# Скомпільовані файли та архіви
 *.class
 *.jar
-*.war
-*.ear
 
-# Налаштування та службові файли IDE (VS Code, IntelliJ IDEA, Eclipse)
 .vscode/
-.idea/
-*.iml
 .settings/
 .project
 .classpath
 
-# Системні файли та журнали
 *.log
-.DS_Store
 Thumbs.db
