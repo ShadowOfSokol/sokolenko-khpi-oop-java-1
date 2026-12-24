@@ -5,7 +5,7 @@
 - **Варіант:** 3 
 - **Репозиторій:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1.git)
 - **Гілка:** `lab07`
-- **Pull Request:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/3)
+- **Pull Request:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/7)
 
 ## Налаштування середовища
 
