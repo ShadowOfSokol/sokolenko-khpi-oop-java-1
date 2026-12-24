@@ -1,6 +1,6 @@
 ## Лабораторна робота № 4: Розгалужені алгоритми
 
-- **Звіт:** [docs/lab04/REPORT.md](docs/lab04/report.md)
+- [Звіт](docs/lab04/report.md)
 - **Варіант:** 3 
 
 ### Команди складання та запуску (Windows PowerShell)
