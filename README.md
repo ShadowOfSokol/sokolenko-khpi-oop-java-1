@@ -1,3 +1,12 @@
-# Лабораторні роботи з курсу «ООП (Java)»
+## Лабораторна робота № 2: Типи даних, змінні, літерали та приведення типів
 
-- [Лабораторна робота № 2 — Типи даних, літерали та перетворення](docs/lab02/report.md)
+- **Звіт:** [docs/lab02/report.md](docs/lab02/report.md)
+- **Варіант:** 3
+
+### Команди складання та запуску (Windows PowerShell)
+
+```powershell
+New-Item -ItemType Directory -Force out | Out-Null
+javac -encoding UTF-8 -d out src\main\java\ua\khpi\oop1\lab02\DataTypesDemo.java
+java -cp out ua.khpi.oop1.lab02.DataTypesDemo
+```
