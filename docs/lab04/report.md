@@ -5,7 +5,7 @@
 - **Варіант:** 3 
 - **Репозиторій:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1.git)
 - **Гілка:** `lab04`
-- **Pull Request:** <посилання на PR після публікації гілки>
+- **Pull Request:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/4)
 
 ## Мета
 
