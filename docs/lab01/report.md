@@ -17,7 +17,7 @@
 
 - Репозиторій: [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1.git)
 - Гілка: `lab01`
-- Pull Request: <URL>
+- Pull Request: [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/1)
 
 ## Мета
 
