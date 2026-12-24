@@ -3,9 +3,9 @@
 - **Тема:** Прикладні обчислення, вирази й оператори
 - **Виконав:** Соколенко Єгор Володимирович КН-1025
 - **Варіант:** 3 
-- **Репозиторій:** https://github.com
+- **Репозиторій:**  [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1.git)
 - **Гілка:** `lab03`
-- **Pull Request:** <URL після створення PR>
+- **Pull Request:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/3)
 
 ## Мета
 
