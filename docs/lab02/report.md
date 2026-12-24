@@ -5,7 +5,7 @@
 - **Варіант:** 3
 - **Репозиторій:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1.git)
 - **Гілка:** `lab02`
-- **Pull Request:** <URL>
+- **Pull Request:** [URL](https://github.com/ShadowOfSokol/sokolenko-khpi-oop-java-1/pull/2)
 
 ## Налаштування середовища
 Роботу зроблена у VS Code, а компіляцію та запуск перевірено через стандартний термінал PowerShell на JDK 21. Від гілки `main` створена нова гілка `lab02`. У `.gitignore` додано `out/`, `bin/`, `.vscode/` та `*.class`, щоб не комітити згенеровані файли.
